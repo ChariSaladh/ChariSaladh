@@ -1,9 +1,9 @@
 ## Hi there 👋
 
-## 💫 About Me:
-🔭 I'm building **Z-SCORE**, a school management platform for Kenyan CBC schools
+##  About Me:
+ I'm building **Z-SCORE**, a school management platform for Kenyan CBC schools
 📊 Data Scientist turning data into decisions: R, statistics, ML and visualization
-🌱 Currently learning Tableau and exploring Kaggle competitions
+ Currently learning Tableau and exploring Kaggle competitions
 💬 Ask me about R, Django, school data and dashboards
 ⚡ Based in Nairobi, Kenya 🇰🇪
 
