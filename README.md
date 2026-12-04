@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 ##  About Me:
-Am a Data Scientist**,
+Am a Data Scientist
 
   **Z-SCORE** founder and Developer, a school management platform for Kenyan CBC schools
 📊 Data Scientist turning data into decisions: R, statistics, ML and visualization
