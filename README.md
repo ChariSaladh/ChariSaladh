@@ -30,8 +30,4 @@ Am a Data Scientist
 - 🏭 [KilnIQ](https://github.com/ChariSaladh/KilnIQ): lime factory tracker
 
 ## 📊 GitHub Stats:
-![Stats](https://github-readme-stats.vercel.app/api?username=ChariSaladh&show_icons=true&theme=dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ChariSaladh&layout=compact&theme=dark)
-
-## 🏆 GitHub Trophies:
-![Trophies](https://github-profile-trophy.vercel.app/?username=ChariSaladh&theme=onedark)
+![Metrics](github-metrics.svg)
