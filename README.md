@@ -6,12 +6,15 @@ Am a Data Scientist
   **Z-SCORE** founder and Developer, a school management platform for Kenyan CBC schools
 📊 Data Scientist turning data into decisions: R, statistics, ML and visualization
  Currently learning Tableau and exploring Kaggle competitions
-💬 Ask me about R, Django, school data and dashboards
+💬 Ask me about R, Django, school data and dashboards,
+ Competing on Kaggle: tabular ML, classification and regression
 ⚡ Based in Nairobi, Kenya 🇰🇪
 
 ## 🌐 Socials:
+## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abdullah-saladh-6bbaab411)
 [![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/chari.saladh/vizzes)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/saladhchari)
 [![Z-SCORE](https://img.shields.io/badge/Z--SCORE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://zscore.pythonanywhere.com/)
 
 ## 💻 Tech Stack:
