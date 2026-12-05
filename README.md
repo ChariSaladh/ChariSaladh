@@ -4,12 +4,12 @@
 Am a Data Scientist
 
   **Z-SCORE** founder and Developer, a school management platform for Kenyan CBC schools
-📊 Data Scientist turning data into decisions: R, statistics, ML and visualization
+ Data Scientist turning data into decisions: R, statistics, ML and visualization
  Currently learning Tableau and exploring Kaggle competitions
-💬 Ask me about R, Django, school data and dashboards,
+ Ask me about R, Django, school data and dashboards,
 
  Competing on Kaggle: tabular ML, classification and regression
-⚡ Based in Nairobi, Kenya 🇰🇪
+ Based in Nairobi, Kenya 🇰🇪
 
 ## 🌐 Socials:
 ## 🌐 Socials:
